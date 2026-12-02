@@ -38,7 +38,7 @@ urlpatterns = [
         name='login'
     ),
     path(
-        route='registro',
+        route='register',
         view=TemplateView.as_view(template_name='users/register.html'),
         name='register'
     ),
